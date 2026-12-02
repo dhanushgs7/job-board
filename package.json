@@ -1,0 +1,14 @@
+{
+  "name": "job-board",
+  "version": "1.0.0",
+  "description": "A small job board with saved jobs feature",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}

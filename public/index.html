@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Board</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Job Board</h1>
+    </header>
+
+    <main>
+      <section id="jobs-section">
+        <h2>Available Jobs</h2>
+        <ul id="jobs-list" class="job-list"></ul>
+      </section>
+
+      <section id="saved-section">
+        <h2>Saved Jobs</h2>
+        <ul id="saved-list" class="job-list"></ul>
+        <p id="saved-empty" class="empty-message" hidden>No saved jobs yet. Click "Save" on a job above.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
